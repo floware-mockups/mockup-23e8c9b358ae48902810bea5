@@ -326,5 +326,15 @@
   "theme": {
     "palette": "prugna",
     "fonts": "editoriale"
-  }
+  },
+  "custom": [
+    {
+      "name": "SegnalazioneScadenzaRup",
+      "title": "Segnalazione scadenza al RUP",
+      "description": "Azione dalla riga con conferma e riscontro della simulazione.",
+      "role": "cell",
+      "pageId": "registro-contratti",
+      "column": "Scadenza"
+    }
+  ]
 }
