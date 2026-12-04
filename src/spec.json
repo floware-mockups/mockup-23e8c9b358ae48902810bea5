@@ -1,0 +1,330 @@
+{
+  "title": "Controllo contratti e scadenze",
+  "description": "Elenco dei contratti e delle concessioni, con scadenze e controlli da fare per evitare proroghe senza titolo.",
+  "accent": "indigo",
+  "pages": [
+    {
+      "id": "controllo-scadenze",
+      "title": "Scadenze e controlli",
+      "description": "Panoramica dei contratti da controllare e delle scadenze in arrivo.",
+      "metrics": [
+        {
+          "label": "Affidamenti dell’anno",
+          "value": "24"
+        },
+        {
+          "label": "Importo affidato",
+          "value": "€ 684.500"
+        },
+        {
+          "label": "Affidamenti sotto soglia",
+          "value": "18"
+        },
+        {
+          "label": "Contratti in scadenza",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Affidamento",
+        "Oggetto",
+        "Operatore economico",
+        "Importo",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "A-2025-018",
+          "Manutenzione degli impianti",
+          "Vela Servizi",
+          "€ 48.000",
+          "18/06/2025",
+          "Controllo da fare"
+        ],
+        [
+          "A-2025-021",
+          "Pulizia degli spazi comunali",
+          "Nubi Cura",
+          "€ 72.500",
+          "22/06/2025",
+          "In scadenza"
+        ],
+        [
+          "A-2025-024",
+          "Gestione del verde",
+          "Lumo Giardini",
+          "€ 39.800",
+          "27/06/2025",
+          "Controllo da fare"
+        ],
+        [
+          "A-2025-029",
+          "Servizio mensa",
+          "Vela Tavola",
+          "€ 126.000",
+          "04/07/2025",
+          "In corso"
+        ],
+        [
+          "A-2025-032",
+          "Manutenzione strade",
+          "Nubi Cantieri",
+          "€ 88.000",
+          "09/07/2025",
+          "In scadenza"
+        ],
+        [
+          "A-2025-036",
+          "Gestione parcheggi",
+          "Lumo Mobilità",
+          "€ 54.200",
+          "16/07/2025",
+          "Controllo da fare"
+        ],
+        [
+          "A-2025-041",
+          "Fornitura materiale per uffici",
+          "Vela Forniture",
+          "€ 12.600",
+          "30/07/2025",
+          "In corso"
+        ],
+        [
+          "A-2025-044",
+          "Illuminazione pubblica",
+          "Nubi Energia",
+          "€ 91.000",
+          "12/08/2025",
+          "In corso"
+        ]
+      ],
+      "form": [
+        "Affidamento",
+        "Oggetto",
+        "Operatore economico",
+        "Importo",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "registro-contratti",
+      "title": "Elenco contratti",
+      "description": "Consulta gli affidamenti e le concessioni. Cerca per oggetto o operatore e filtra per stato.",
+      "metrics": [
+        {
+          "label": "Contratti attivi",
+          "value": "19"
+        },
+        {
+          "label": "In scadenza entro 30 giorni",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Affidamento",
+        "Oggetto",
+        "Operatore economico",
+        "Importo",
+        "CIG",
+        "RUP",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "A-2025-018",
+          "Manutenzione degli impianti",
+          "Vela Servizi",
+          "€ 48.000",
+          "CIG-X7M4K2",
+          "Nubi Ufficio Tecnico",
+          "18/06/2025",
+          "Controllo da fare"
+        ],
+        [
+          "A-2025-021",
+          "Pulizia degli spazi comunali",
+          "Nubi Cura",
+          "€ 72.500",
+          "CIG-P3L8V1",
+          "Lumo Ufficio Gare",
+          "22/06/2025",
+          "In scadenza"
+        ],
+        [
+          "A-2025-024",
+          "Gestione del verde",
+          "Lumo Giardini",
+          "€ 39.800",
+          "CIG-R6N2B9",
+          "Vela Ufficio Tecnico",
+          "27/06/2025",
+          "Controllo da fare"
+        ],
+        [
+          "A-2025-029",
+          "Servizio mensa",
+          "Vela Tavola",
+          "€ 126.000",
+          "CIG-H5Q1D7",
+          "Nubi Ufficio Gare",
+          "04/07/2025",
+          "In corso"
+        ],
+        [
+          "A-2025-032",
+          "Manutenzione strade",
+          "Nubi Cantieri",
+          "€ 88.000",
+          "CIG-A9F3W6",
+          "Lumo Ufficio Tecnico",
+          "09/07/2025",
+          "In scadenza"
+        ],
+        [
+          "A-2025-036",
+          "Gestione parcheggi",
+          "Lumo Mobilità",
+          "€ 54.200",
+          "CIG-T2C8J4",
+          "Vela Ufficio Gare",
+          "16/07/2025",
+          "Controllo da fare"
+        ],
+        [
+          "A-2025-041",
+          "Fornitura materiale per uffici",
+          "Vela Forniture",
+          "€ 12.600",
+          "CIG-M4Z7E2",
+          "Nubi Ufficio Gare",
+          "30/07/2025",
+          "In corso"
+        ],
+        [
+          "A-2025-044",
+          "Illuminazione pubblica",
+          "Nubi Energia",
+          "€ 91.000",
+          "CIG-B8K5S3",
+          "Lumo Ufficio Tecnico",
+          "12/08/2025",
+          "In corso"
+        ]
+      ],
+      "form": [
+        "Affidamento",
+        "Oggetto",
+        "Operatore economico",
+        "Importo",
+        "CIG",
+        "RUP",
+        "Scadenza",
+        "Stato"
+      ]
+    },
+    {
+      "id": "controlli-programmati",
+      "title": "Controlli da fare",
+      "description": "Tieni sotto controllo gli affidamenti da verificare entro 30 giorni dalla stipula e prima della scadenza.",
+      "metrics": [
+        {
+          "label": "Controlli da fare",
+          "value": "7"
+        },
+        {
+          "label": "Scadenze prossime",
+          "value": "5"
+        }
+      ],
+      "columns": [
+        "Affidamento",
+        "Oggetto",
+        "Data stipula",
+        "Controllo entro",
+        "Scadenza",
+        "Stato"
+      ],
+      "rows": [
+        [
+          "A-2025-018",
+          "Manutenzione degli impianti",
+          "19/05/2025",
+          "18/06/2025",
+          "18/06/2025",
+          "Da verificare"
+        ],
+        [
+          "A-2025-021",
+          "Pulizia degli spazi comunali",
+          "23/05/2025",
+          "22/06/2025",
+          "22/06/2025",
+          "Da verificare"
+        ],
+        [
+          "A-2025-024",
+          "Gestione del verde",
+          "28/05/2025",
+          "27/06/2025",
+          "27/06/2025",
+          "In corso"
+        ],
+        [
+          "A-2025-029",
+          "Servizio mensa",
+          "04/06/2025",
+          "04/07/2025",
+          "04/07/2025",
+          "In corso"
+        ],
+        [
+          "A-2025-032",
+          "Manutenzione strade",
+          "09/06/2025",
+          "09/07/2025",
+          "09/07/2025",
+          "Da verificare"
+        ],
+        [
+          "A-2025-036",
+          "Gestione parcheggi",
+          "16/06/2025",
+          "16/07/2025",
+          "16/07/2025",
+          "Da verificare"
+        ],
+        [
+          "A-2025-041",
+          "Fornitura materiale per uffici",
+          "30/06/2025",
+          "30/07/2025",
+          "30/07/2025",
+          "Da verificare"
+        ],
+        [
+          "A-2025-044",
+          "Illuminazione pubblica",
+          "13/07/2025",
+          "12/08/2025",
+          "12/08/2025",
+          "In corso"
+        ]
+      ],
+      "form": [
+        "Affidamento",
+        "Oggetto",
+        "Data stipula",
+        "Controllo entro",
+        "Scadenza",
+        "Stato"
+      ]
+    }
+  ],
+  "theme": {
+    "palette": "prugna",
+    "fonts": "editoriale"
+  }
+}
